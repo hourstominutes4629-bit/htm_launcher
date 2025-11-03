@@ -1,0 +1,75 @@
+# ============================================
+# HTM RPA Launcher — Full Environment
+# 통합 자동화 / 크롤링 / 엑셀 / 로그 / 배포 환경
+# ============================================
+
+# --- UI / Framework ---
+PyQt5==5.15.10
+requests==2.31.0
+python-dotenv==1.0.1
+psutil==5.9.8
+colorama==0.4.6
+tqdm==4.66.3
+rich==13.7.1
+loguru==0.7.2
+
+# --- Web / Automation / Crawling ---
+selenium==4.16.0
+webdriver-manager==4.0.2
+beautifulsoup4==4.12.3
+lxml==5.2.1
+pyautogui==0.9.54
+keyboard==0.13.5
+opencv-python==4.10.0.84
+
+# --- Data / Excel / PDF ---
+pandas==2.2.2
+openpyxl==3.1.5
+xlrd==2.0.1
+xlsxwriter==3.2.0
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+reportlab==4.1.0
+
+# --- OCR / 이미지 ---
+Pillow==10.3.0
+pytesseract==0.3.10
+
+# --- File / Compression / Utils ---
+py7zr==0.21.0
+send2trash==1.8.3
+humanfriendly==10.0
+packaging==24.1
+
+# --- Web / API / Server ---
+Flask==3.0.3
+Flask-Cors==4.0.0
+gotrue==2.4.2
+storage3==0.5.3
+postgrest==0.15.0
+cryptography==43.0.1
+pyjwt==2.8.0
+
+# --- Email / Communication ---
+yagmail==0.15.293
+email-validator==2.1.0.post1
+
+# --- Database ---
+SQLAlchemy==2.0.32
+pymysql==1.1.1
+
+# --- Scheduler / Time ---
+schedule==1.2.1
+python-dateutil==2.9.0.post0
+pytz==2024.1
+tzlocal==5.2
+
+# --- Multiprocessing / Testing ---
+multiprocess==0.70.16
+pytest==8.3.2
+
+# --- System dependencies ---
+urllib3==2.2.3
+certifi==2024.8.30
+idna==3.7
+charset-normalizer==3.3.2
